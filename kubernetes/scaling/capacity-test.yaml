@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: capacity-test
+  namespace: employee
+spec:
+  replicas: 2
+
+  selector:
+    matchLabels:
+      app: capacity-test
+
+  template:
+    metadata:
+      labels:
+        app: capacity-test
+
+    spec:
+      containers:
+        - name: capacity-test
+          image: busybox:1.37
+          command:
+            - sleep
+            - "86400"
+          resources:
+            requests:
+              cpu: 1000m
+              memory: 64Mi
+            limits:
+              cpu: 1000m
+              memory: 64Mi

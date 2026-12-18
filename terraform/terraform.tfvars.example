@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and fill in your own values (terraform.tfvars is gitignored).
+aws_region   = "us-east-2"
+project_name = "eks-lab"
+environment  = "lab"
+
+# A supported EKS minor version, e.g. from: aws eks describe-cluster-versions
+kubernetes_version = "1.36"
+
+# Your public IP for the EKS API endpoint, e.g. from: curl -4 https://checkip.amazonaws.com
+public_access_cidrs = [
+  "<YOUR_PUBLIC_IP>/32"
+]
