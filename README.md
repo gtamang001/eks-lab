@@ -74,6 +74,10 @@ The AWS Load Balancer Controller and Metrics Server are installed separately usi
 
 ## Repository structure
 
+Source code: **[github.com/gtamang001/eks-lab](https://github.com/gtamang001/eks-lab)**
+
+Jump to: [`terraform/`](https://github.com/gtamang001/eks-lab/tree/main/terraform) · [`application/`](https://github.com/gtamang001/eks-lab/tree/main/application) · [`kubernetes/`](https://github.com/gtamang001/eks-lab/tree/main/kubernetes) · [`helm/`](https://github.com/gtamang001/eks-lab/tree/main/helm) · [Runbook](https://github.com/gtamang001/eks-lab/blob/main/EKS-LAB-RUNBOOK.md)
+
 ```text
 .
 ├── README.md
